@@ -1,6 +1,6 @@
 # Hey there, I'm Tarek! 👋
 
-### AI Engineer | LLM Builder | Applied ML Enthusiast
+### AI Engineer | Applied ML Enthusiast
 
 I enjoy turning ideas into AI systems that actually work. From building intelligent agents that interact with tools, to developing voice-powered applications and retrieval systems that make information accessible.
 
@@ -41,7 +41,7 @@ Designed and evaluated two approaches to detect adversarial attacks without requ
 
 ## Tech Stack
 
-**Languages:** Python, SQL, C/C++, JavaScript
+**Languages:** Python, SQL
 
 **AI & Machine Learning:** PyTorch, TensorFlow, Scikit-learn, NLP, Computer Vision, Adversarial ML
 
